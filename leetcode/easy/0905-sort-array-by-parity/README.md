@@ -39,9 +39,9 @@ Output: [0]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 2 ms (beats 61.44%)  
-**Memory:** 19.8 MB (beats 39.42%)  
-**Submitted:** 2026-12-12T14:09:28.908Z  
+**Runtime:** 0 ms  
+**Memory:** 19 MB  
+**Submitted:** 2026-12-12T14:13:49.884Z  
 
 ```py
 class Solution:
@@ -55,7 +55,7 @@ class Solution:
                 ans.append(i)
             else: 
                 ans2.append(i)
-        ans = ans + ans2
+        ans.extend(ans2)
         return ans
 
 ```
