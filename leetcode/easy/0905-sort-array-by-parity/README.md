@@ -39,9 +39,9 @@ Output: [0]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19 MB  
-**Submitted:** 2026-12-12T14:13:49.884Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.8 MB (beats 17.48%)  
+**Submitted:** 2026-12-12T14:14:01.675Z  
 
 ```py
 class Solution:
