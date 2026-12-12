@@ -9,5 +9,5 @@ class Solution:
                 ans.append(i)
             else: 
                 ans2.append(i)
-        ans = ans + ans2
+        ans.extend(ans2)
         return ans
