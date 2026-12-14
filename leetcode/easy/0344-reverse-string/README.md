@@ -38,18 +38,24 @@ Output: ["h","a","n","n","a","H"]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 23.5 MB (beats 42.70%)  
-**Submitted:** 2026-12-14T16:01:32.437Z  
+**Runtime:** 4 ms (beats 17.68%)  
+**Memory:** 23.6 MB (beats 19.83%)  
+**Submitted:** 2026-12-14T16:04:28.765Z  
 
 ```py
 class Solution:
     def reverseString(self, s: list[str]) -> None:
         """
         Do not return anything, modify s in-place instead.
-        """
-        s=s.reverse()
-         
+        # """
+        # s=s.reverse()
+        i = 0
+        j = len(s) - 1
+        while i<j:
+          s[i] , s[j] = s[j] ,s[i]
+          i+=1
+          j-=1  
+        
 ```
 
 ---
