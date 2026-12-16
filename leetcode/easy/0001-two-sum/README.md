@@ -60,18 +60,26 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1990 ms (beats 6.60%)  
-**Memory:** 19.4 MB (beats 97.96%)  
-**Submitted:** 2026-12-09T13:19:33.522Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 20.5 MB (beats 18.41%)  
+**Submitted:** 2026-12-16T13:08:32.105Z  
 
 ```py
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-        ans = []
-        for i in range(len(nums)):
-            for j in range(i+1 , len(nums)):
-                if nums[i] + nums[j] == target:
-                    return[i,j]
+        # ans = []
+        # for i in range(len(nums)):
+        #     for j in range(i+1 , len(nums)):
+        #         if nums[i] + nums[j] == target:
+        #             return[i,j]
+        n = len(nums)
+        dict1 = {}
+        for i in range(n):
+            rem = target - nums[i]
+            if rem in dict1:
+                return [dict1[rem] , i]
+            dict1[nums[i]] = i
+           
 
                 
 ```
