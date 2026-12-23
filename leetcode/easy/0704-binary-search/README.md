@@ -42,9 +42,9 @@ Explanation: 2 does not exist in nums so return -1
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 12.1 MB  
-**Submitted:** 2026-12-23T13:02:07.603Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 13.2 MB (beats 9.08%)  
+**Submitted:** 2026-12-23T13:02:12.965Z  
 
 ```py
 class Solution(object):
@@ -59,8 +59,7 @@ class Solution(object):
         high = n-1
        
         
-        if target not in nums:
-            return -1
+        
         while low <= high:
             mid = (low + high)//2
             if nums[mid] == target:
@@ -70,7 +69,8 @@ class Solution(object):
                 high = mid-1
             if nums[mid] < target:
                 low = mid+1
-        return mid
+        return -1
+
 
         
 ```
